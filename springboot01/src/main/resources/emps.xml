@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<emps>
+    <emp>
+        <name>Tom</name>
+        <age>20</age>
+        <gender>male</gender>
+    </emp>
+    <emp>
+        <name>Jerry</name>
+        <age>22</age>
+        <gender>female</gender>
+    </emp>
+</emps>
